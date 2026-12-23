@@ -1,0 +1,16 @@
+station_id,location,land_use,latitude,longitude,morning_db,afternoon_db,evening_db,night_db,day_limit_db,night_limit_db,complaints,primary_source,recommended_control
+MYS-01,K.R. Circle,Commercial,12.3052,76.6552,75.0,78.0,81.0,63.8,65,55,42,Heavy Traffic & Honking,Acoustic Noise Barriers + AI No-Honking Cameras
+MYS-02,Sayyaji Rao Road,Commercial,12.3118,76.6531,73.0,76.0,79.0,61.5,65,55,36,Buses & Commercial Activity,Strict No-Honking & Heavy Vehicle Diversion
+MYS-03,Devaraja Market,Commercial,12.3095,76.6517,71.0,73.8,76.6,57.2,65,55,29,Vendor Crowd & Auto-Rickshaws,No-Honking Enforcement & Pedestrianization
+MYS-04,K.R. Hospital Zone,Silence,12.3133,76.6498,61.5,64.2,66.9,51.4,50,40,51,Adjacent Main Road Traffic,Acoustic Noise Barriers + Strict Silence Signage
+MYS-05,JSS Hospital / Agrahara,Silence,12.2979,76.6528,57.0,59.4,61.8,47.6,50,40,34,Ambulance Sirens & Junction Traffic,AI Decibel Cameras & Green Buffer Belts
+MYS-06,Manasagangotri Campus,Silence,12.3131,76.6198,45.5,47.5,49.5,38.4,50,40,4,Low Internal Campus Traffic,Maintain Existing Tree Canopy
+MYS-07,Gokulam 3rd Stage,Residential,12.3274,76.6275,51.0,53.1,55.2,42.1,55,45,7,Local Two-Wheelers,Speed Calming & Green Buffers
+MYS-08,Jayalakshmipuram,Residential,12.3212,76.6256,54.0,56.4,58.8,46.5,55,45,15,Commercial Spillover & Cafes,Evening Noise Curfew & Green Buffer Belts
+MYS-09,Vijayanagar 2nd Stage,Residential,12.3321,76.6138,56.5,59.0,61.5,48.9,55,45,21,Ring Road Connector Traffic,Heavy Vehicle Night Diversion & Porous Asphalt
+MYS-10,Kuvempunagar,Residential,12.2889,76.6267,52.0,54.5,57.0,44.0,55,45,11,Evening Market & Delivery Vans,Timed Delivery Windows
+MYS-11,Bannimantap,Commercial,12.3345,76.6562,69.0,71.6,74.2,59.8,65,55,27,Highway Bus Corridor,Acoustic Barriers & Heavy Vehicle Diversion
+MYS-12,Nazarbad,Residential,12.3036,76.6664,54.5,56.8,59.1,46.2,55,45,14,Tourist Buses Near Zoo,Tourist Bus Rerouting & Green Buffer Belts
+MYS-13,Hebbal Industrial Area,Industrial,12.3568,76.6124,76.5,80.5,79.1,72.1,75,70,19,Manufacturing Plants & Freight Trucks,Industrial Acoustic Enclosures & Porous Asphalt
+MYS-14,Metagalli Industrial Estate,Industrial,12.3452,76.6311,72.5,76.5,74.5,67.5,75,70,12,Machinery & Logistics Hubs,Green Buffer Belts & Scheduled Freight
+MYS-15,Mysuru Palace East Gate,Silence,12.3051,76.6584,55.0,57.7,60.4,45.2,50,40,23,Tourist Vehicles & Loudspeakers,Loudspeaker Ban & Electric Shuttle Zone
