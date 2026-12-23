@@ -193,7 +193,7 @@ with tab1:
     if filtered_df.empty:
         st.warning("No monitoring stations match the selected sidebar filters.")
     else:
-        fig_map = px.scatter_mapbox(
+        fig_map = px.scatter_map(
             filtered_df,
             lat="latitude",
             lon="longitude",
@@ -217,7 +217,7 @@ with tab1:
             size_max=28,
             zoom=11.5,
             center={"lat": 12.313, "lon": 76.640},
-            mapbox_style="carto-positron",
+            map_style="carto-positron",
             height=520,
         )
         fig_map.update_layout(margin={"r": 0, "t": 0, "l": 0, "b": 0})
